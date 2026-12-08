@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/qr-code-component-7cnGaRvPvR)
-- Live Site URL: [Live Site](https://nikita-cheropkin.github.io/FrontendManorProject-4/qr-code-component/index.html)
+- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/agency-landing-page-built-with-react-and-tailwind-css-reNZAJ6-eC)
+- Live Site URL: [Live Site](https://nikita-cheropkin.github.io/FrontendMentorProject-17/)
 
 ## My process
 
